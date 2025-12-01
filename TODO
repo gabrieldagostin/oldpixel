@@ -1,0 +1,41 @@
+PARA GANHAR 10 NO tcc
+
+SLIDE:
+Após o termino da criação do sistema recriar a modelagem do diagrama de classe -OK-;
+Após o termino da criação do sistema recriar a modelagem do diagrama de casos de uso -OK-;
+Após o termino da criação do sistema rever os RF e RNF se batem com o sistema -OK-;
+Após o termino da criação do sistema rever o penúltimo slide -OK-;
+
+DOCUMENTAÇÃO:
+2 - Modelagem de sistema colocar os diagramas atualizados e rever as RF, RNF e regras de negócios se estão coerentes com o sistema -OK-;
+3 - Preencher;
+4 - Preencher;
+6 - Colocar os anexos;
+
+Sistema:
+Arrumar a nav que desaparece em list e game_page  -OK-;
+Colocar created_at e update_at no banco(TIMESTAMP)  -OK-;
+Possibilitar que os usuários possam cadastrar comentários para os jogos -OK-;
+Ao avaliar não duplicar a avaliação e sim atualiza-la -OK-;
+Ao realizar avaliação em jogos não retornar aviso de erro na tela -OK-;
+A avaliação ficar selecionada ao reentrar na página do jogo -OK-;
+active vir true ao adicionar jogo -OK-;
+Trazer a descrição da API e colocar na página do jogo (se possível traduzida) -OK-;
+Fazer o botão atualizar em profile funcionar -OK- ;
+index não mostra dashboard mesmo estando logado como admin -OK-;
+Cards onde ficam as imagem terem sempre a mesma largura e tamanho -OK-;
+Ver uma possível API para conseguir pegar os vídeos do youtube -OK-;
+
+Adicionar mais screenshots para a página game Page;
+Usuários poderem indicar jogos a serem adicionados ao sistema;
+Melhorar o visual do site trocando cores, colocando efeitos como hover, mudando a fonte;
+ID's das tabelas que se relacionam com game sendo pulados;
+Mover os script para um arquivo.js próprio;
+
+Talvez outra hora:
+
+Atualizar o dashboard permitindo informações importantes sobre os jogos e avaliações e terminar o CRUD de jogos e usuários, adicionando paginação nas listas e novos campos;
+Possibilitar o admin ver o total de usuários cadastrados no último mês;
+Tirar linha branca debaixo das caixas de pesquisa;
+Fazer o site ficar totalmente responsivo (não necessário mas bom);
+Fazer ser possível trocar a foto de perfil do usuário;

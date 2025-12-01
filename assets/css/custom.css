@@ -1,0 +1,639 @@
+.btn-gamer {
+    display: inline-block;
+    padding: 12px 30px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #1e00ff;
+    background: linear-gradient(90deg, #ffa600, #ffcc33);
+    border: 2px solid #ffae00;
+    border-radius: 35px;
+    box-shadow: 0 0 15px #ffae00, 0 0 30px #ffae00 inset;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    animation: pulse-glow 2s infinite;
+    position: relative;
+    z-index: 1;
+}
+
+.btn-gamer::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255, 255, 255, 0.4) 0%, transparent 60%);
+    transform: rotate(45deg);
+    transition: all 0.5s ease;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.btn-gamer:hover::before {
+    opacity: 1;
+    top: -60%;
+    left: -60%;
+}
+
+.btn-gamer:hover {
+    background: #ffc400;
+    color: #ffae00;
+    box-shadow: 0 0 25px #7a5505, 0 0 40px #ffae00 inset;
+    transform: scale(1.07);
+}
+
+@keyframes pulse-glow {
+    0% {
+        box-shadow: 0 0 10px #ffae00, 0 0 20px #ffd000 inset;
+    }
+
+    50% {
+        box-shadow: 0 0 25px #ffae00, 0 0 40px #ffd000 inset;
+    }
+
+    100% {
+        box-shadow: 0 0 10px #ffae00, 0 0 20px #ffd000 inset;
+    }
+}
+
+
+
+
+
+/* From Uiverse.io by yashasvi9199 */ 
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 2em;
+  padding-right: 2em;
+  padding-bottom: 0.4em;
+  background-color: #171717;
+  border-radius: 25px;
+  transition: 0.4s ease-in-out;
+}
+
+.card {
+  background-image: linear-gradient(163deg, #ffae00 0%, #3700ff 80%);
+  border-radius: 22px;
+  transition: all 0.3s;
+  position: relative;
+  margin-top: 100px;
+}
+
+.card2 {
+  border-radius: 0;
+  transition: all 0.2s;
+}
+
+.card2:hover {
+  transform: scale(0.92);
+  border-radius: 20px;
+}
+
+.card:hover {
+  box-shadow: 0px 0px 30px 1px rgb(255, 225, 0);
+}
+
+#heading {
+  text-align: center;
+  margin: 2em;
+  color: rgb(255, 255, 255);
+  font-size: 1.2em;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  border-radius: 25px;
+  padding: 0.6em;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: #171717;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-icon {
+  height: 1.3em;
+  width: 1.3em;
+  fill: white;
+}
+
+.input-field {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #d3d3d3;
+}
+
+.form .btn {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 2.5em;
+}
+
+.button1 {
+  padding: 0.5em;
+  padding-left: 1.1em;
+  padding-right: 1.1em;
+  border-radius: 5px;
+  margin-right: 0.5em;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+}
+
+.button1:hover {
+  background-color: black;
+  color: white;
+}
+
+.button2 {
+  padding: 0.5em;
+  padding-left: 2.3em;
+  padding-right: 2.3em;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+}
+
+.button2:hover {
+  background-color: black;
+  color: white;
+}
+
+.button3 {
+  margin-bottom: 3em;
+  padding: 0.5em;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+}
+
+.button3:hover {
+  background-color: #3700ff;
+  color: white;
+}
+
+
+
+
+
+.form-crud {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-left: 2em;
+  padding-right: 2em;
+  padding-bottom: 0.4em;
+  background-color: #171717;
+  transition: 0.4s ease-in-out;
+}
+
+#heading-crud {
+  text-align: center;
+  margin: 1em;
+  color: rgb(255, 255, 255);
+  font-size: 2.2em;
+}
+
+.field-crud {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5em;
+  border-radius: 25px;
+  padding: 0.6em;
+  border: none;
+  outline: none;
+  color: white;
+  background-color: #171717;
+  box-shadow: inset 2px 5px 10px rgb(5, 5, 5);
+}
+
+.input-icon-crud {
+  height: 1.3em;
+  width: 1.3em;
+  fill: white;
+}
+
+.input-field-crud {
+  background: none;
+  border: none;
+  outline: none;
+  width: 100%;
+  color: #d3d3d3;
+}
+
+.form-crud .btn-crud {
+  display: flex;
+  justify-content: center;
+  flex-direction: row;
+  margin-top: 2.0em;
+  margin-bottom: 2.5em;
+}
+
+.button1-crud {
+  padding: 0.5em;
+  padding-left: 1.1em;
+  padding-right: 1.1em;
+  border-radius: 5px;
+  margin-right: 0.5em;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+}
+
+.button1-crud:hover {
+  background-color: black;
+  color: white;
+}
+
+.button2-crud {
+  padding: 0.5em;
+  padding-left: 2.3em;
+  padding-right: 2.3em;
+  border-radius: 5px;
+  border: none;
+  outline: none;
+  transition: 0.4s ease-in-out;
+  background-color: #252525;
+  color: white;
+}
+
+.button2-crud:hover {
+  background-color: black;
+  color: white;
+}
+
+
+
+
+
+.accordion details {
+    background: #0a0f1a; 
+    margin-bottom: 12px;
+    border-radius: 12px;
+    border: 1px solid #ffe600;
+    box-shadow: 0 0 8px rgba(255, 230, 0, 0.4);
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.accordion details[open] {
+    box-shadow: 
+        0 0 18px rgba(255, 230, 0, 0.9),
+        0 0 30px rgba(255, 230, 0, 0.4) inset;
+    border-color: #ffef53;
+}
+
+.accordion summary {
+    padding: 16px 20px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #ffe600;
+    background: linear-gradient(90deg, #05070b, #0d1a33);
+    user-select: none;
+    list-style: none;
+    position: relative;
+}
+
+.accordion summary::after {
+    content: "▾";
+    position: absolute;
+    right: 20px;
+    font-size: 1.3rem;
+    color: #ffe600;
+    transition: .3s ease;
+}
+
+.accordion > details[open] > summary::after {
+    transform: rotate(180deg);
+}
+
+.accordion .sub {
+    margin: 10px 0;
+    border: 1px solid rgba(255, 230, 0, 0.6);
+    border-radius: 8px;
+    background: #0b1224;
+    box-shadow: 0 0 10px rgba(255, 230, 0, 0.3) inset;
+}
+
+.accordion .sub summary {
+    padding: 10px 15px;
+    font-size: 1rem;
+    color: #fffa9e;
+    background: #091022;
+}
+
+.accordion .sub summary:hover {
+    background: #131f3d;
+}
+
+.accordion .sub summary::after {
+    content: "▾";
+    position: absolute;
+    right: 20px;
+    font-size: 1rem;
+    color: #fffa9e;
+    transition: .3s ease;
+}
+
+.accordion .sub[open] > summary::after {
+    transform: rotate(180deg);
+}
+
+.accordion .content,
+.accordion .sub p {
+    padding: 15px 20px;
+    color: #fffacc;
+    animation: fade .3s ease;
+}
+
+@keyframes fade {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+
+
+
+
+.table-glow {
+    width: 100%;
+    border-collapse: collapse;
+    background: #0d0d0d;
+    color: #fff;
+}
+
+.table-glow th {
+    background: #141414;
+    padding: 12px;
+    border-bottom: 2px solid #444;
+}
+
+.table-glow td {
+    padding: 12px;
+    border-bottom: 1px solid #222;
+}
+
+.table-glow tr {
+    transition: .3s ease;
+}
+
+.table-glow tr:hover {
+    background: #111;
+    box-shadow: 0 0 10px #00fbff;
+    transform: scale(1.01);
+}
+
+
+
+
+
+#results {
+    position: absolute !important;
+    top: calc(100% + 5px);
+    left: 0;
+    width: 100%;
+    background: #222 !important;
+    border: 1px solid #555;
+    max-height: 200px;
+    overflow-y: auto;
+    z-index: 999999 !important;
+}
+
+.result-item {
+    padding: 10px;
+    cursor: pointer;
+    color: #eee; 
+}
+
+.result-item:hover {
+    background-color: #eee;
+    color: #000;
+}
+
+
+
+
+
+/* From Uiverse.io by LeonKohli */ 
+.radio {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-direction: row-reverse;
+}
+
+.radio > input {
+  position: absolute;
+  appearance: none;
+}
+
+.radio > label {
+  cursor: pointer;
+  font-size: 30px;
+  position: relative;
+  display: inline-block;
+  transition: transform 0.3s ease;
+}
+
+.radio > label > svg {
+  fill: #666;
+  transition: fill 0.3s ease;
+}
+
+.radio > label::before,
+.radio > label::after {
+  content: "";
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  background-color: #ff9e0b;
+  border-radius: 50%;
+  opacity: 0;
+  transform: scale(0);
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+  animation: particle-explosion 1s ease-out;
+}
+
+.radio > label::before {
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+}
+
+.radio > label::after {
+  bottom: -15px;
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+}
+
+.radio > label:hover::before,
+.radio > label:hover::after {
+  opacity: 1;
+  transform: translateX(-50%) scale(1.5);
+}
+
+.radio > label:hover {
+  transform: scale(1.2);
+  animation: pulse 0.6s infinite alternate;
+}
+
+.radio > label:hover > svg,
+.radio > label:hover ~ label > svg {
+  fill: #ff9e0b;
+  filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+  animation: shimmer 1s ease infinite alternate;
+}
+
+.radio > input:checked + label > svg,
+.radio > input:checked + label ~ label > svg {
+  fill: #ff9e0b;
+  filter: drop-shadow(0 0 15px rgba(255, 158, 11, 0.9));
+  animation: pulse 0.8s infinite alternate;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.1);
+  }
+}
+
+@keyframes particle-explosion {
+  0% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    filter: drop-shadow(0 0 10px rgba(255, 158, 11, 0.5));
+  }
+  100% {
+    filter: drop-shadow(0 0 20px rgba(255, 158, 11, 1));
+  }
+}
+
+.radio > input:checked + label:hover > svg,
+.radio > input:checked + label:hover ~ label > svg {
+  fill: #e58e09;
+}
+
+.radio > label:hover > svg,
+.radio > label:hover ~ label > svg {
+  fill: #ff9e0b;
+}
+
+.radio input:checked ~ label svg {
+  fill: #ffa723;
+}
+
+
+
+
+
+/* From Uiverse.io by gharsh11032000 */ 
+.radio-button-container {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.radio-button {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+.radio-button__input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radio-button__label {
+  display: inline-block;
+  padding-left: 30px;
+  margin-bottom: 10px;
+  position: relative;
+  font-size: 15px;
+  color: #f2f2f2;
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.radio-button__custom {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #555;
+  transition: all 0.3s ease;
+}
+
+.radio-button__input:checked + .radio-button__label .radio-button__custom {
+  background-color: #4c8bf5;
+  border-color: transparent;
+  transform: scale(0.8);
+  box-shadow: 0 0 20px #4c8bf580;
+}
+
+.radio-button__input:checked + .radio-button__label {
+  color: #4c8bf5;
+}
+
+.radio-button__label:hover .radio-button__custom {
+  transform: scale(1.2);
+  border-color: #4c8bf5;
+  box-shadow: 0 0 20px #4c8bf580;
+}
+
+
+
+
+
+.pixel-font-pages {
+    font-family: "Press Start 2P", cursive;
+}
+
+
