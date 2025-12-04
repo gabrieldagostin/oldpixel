@@ -498,7 +498,7 @@ require_once('../config/config.php');
 
                                         <details class="sub" id="sub-user-add">
                                             <summary>Cadastrar Usuários</summary>
-                                            <form method="post" class="form-crud" action="../process/create_acount.php">
+                                            <form method="post" class="form-crud" action="../process/create_acount_admin.php">
                                                 <p id="heading-crud">Cadastro</p>
                                                 <div class="field-crud">
                                                     <svg xmlns="http://www.w3.org/2000/svg" fill="currentColor"
